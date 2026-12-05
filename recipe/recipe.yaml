@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "0.0.8"
+  version: "0.0.9"
 
 package:
   name: graphed-histogram
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/g/graphed-histogram/graphed_histogram-${{ version }}.tar.gz
-  sha256: 4be27db68751f41f0fd9b1ba70fcb6f9a9133d24b14b303ab159d3eb04d7c17f
+  sha256: 53768ee08403c4a643b298f8aaf1ceb3f0e0e61563d4b5b688b115078e49218c
 
 build:
   noarch: python
